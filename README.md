@@ -1,6 +1,6 @@
 # Acknowledgementhub
 
-This repository contains the Flask application for Acknowledgementhub.
+This repository contains the Flask application for Acknowledgementhub
 
 ## Setup and Installation
 
